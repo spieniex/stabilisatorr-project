@@ -1,2 +1,0 @@
-# stabilisatorr-project
-project
